@@ -1,0 +1,48 @@
+Generate Service Areas
+=====================
+Parameters
+
+Facilities     MilwaukeeArea_GroceryStores2023
+Break Values     0.5 1
+Break Units     Miles
+Analysis Region     
+Travel Direction     Away From Facility
+Time of Day     
+Use Hierarchy     false
+UTurn at Junctions     Allowed Only at Intersections and Dead Ends
+Geometry at Overlaps     Overlapping
+Geometry at Cutoffs     Rings
+Detailed Polygons     false
+Polygon Trim Distance     100 Meters
+Polygon Simplification Tolerance     10 Meters
+Point Barriers     in_memory\feature_set1
+Line Barriers     in_memory\feature_set2
+Polygon Barriers     in_memory\feature_set3
+Restrictions     'Avoid Carpool Roads';'Avoid Express Lanes';'Avoid Gates';'Avoid Private Roads';'Avoid Unpaved Roads';'Driving an Automobile';'Roads Under Construction Prohibited';'Through Traffic Prohibited'
+Attribute Parameter Values     in_memory\record_set
+Time Zone for Time of Day     Geographically Local
+Travel Mode     Custom
+Impedance     Travel Distance
+Save Output Network Analysis Layer     false
+Overrides     
+Time Impedance     TravelTime
+Distance Impedance     Miles
+Polygon Detail     Standard
+Output Type     Polygons
+Output Format     Feature Set
+Ignore Invalid Locations     true
+Service Areas     S:\GIS and Data Projects\2023\05_21_23_FreshFoodAccess\FreshFoodAccess_2023\FreshFoodAccess_2023.gdb\feature_set4
+Solve Succeeded     true
+Output Network Analysis Layer     
+Output Facilities     S:\GIS and Data Projects\2023\05_21_23_FreshFoodAccess\FreshFoodAccess_2023\FreshFoodAccess_2023.gdb\feature_set5
+Output Service Area Lines     
+Output Result File     
+Output Network Analysis Layer Package     
+=====================
+Messages
+
+Submitted.
+Executing...
+Location "Location 105" in "Facilities" is unlocated.
+WARNING 030025: Partial solution generated.
+Succeeded.
